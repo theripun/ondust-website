@@ -1,0 +1,2 @@
+# Environment variables for Ondust Engine
+NEXT_PUBLIC_SSH_PASSWORD="Intellaris@781318" 
